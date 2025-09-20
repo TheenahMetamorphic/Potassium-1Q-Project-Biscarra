@@ -1,0 +1,70 @@
+.bghome{
+    background-image: url("backg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+a{
+    text-decoration: none;
+   color: rgb(255, 255, 255);
+
+}
+.navitem1{
+    text-decoration: underline;
+}
+body {
+  background-color: white;
+}
+ .header {
+    display: flex;
+    background-color: rgba(13, 23, 7, 0.817);
+    align-items: center;
+}
+.navbar{
+    display: flex;
+    gap:45px;
+    flex: 1;
+   justify-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 20px;}
+    
+.logo img{
+    display: flex;
+width: 205px;
+margin: 10px;
+}
+
+.title{
+    display: flex;
+    background-color: rgba(145, 155, 145, 0.24);
+}
+
+.pagetitle{
+    margin-left: 120px;
+    font-size: larger;
+    color: rgba(13, 23, 7, 0.817);
+}
+
+.name{ 
+    font-size: 25px;
+    margin-top: 150px;
+   text-align: center;
+    color: rgb(193, 205, 193);
+    font-family:'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.name h1{
+    margin-bottom: 5px;
+}
+.name p{
+    max-width: 500px;
+    margin:0 auto;
+   text-align: center;
+    font-size: 15px;
+}
+ 
+
+.quote1{
+    display: flex;
+    color: azure;
+    justify-content: center;
+    margin-top: 400px;
+}

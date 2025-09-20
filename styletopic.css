@@ -1,0 +1,155 @@
+.bghome{
+    background-image: url("gradient.png");
+    background-repeat:no-repeat;
+    background-size: cover;
+}
+a{
+    text-decoration: none;
+   color: rgb(255, 255, 255);
+
+}
+.navitem2{
+    text-decoration: underline;
+}
+body {
+  background-color: whitesmoke;
+}
+ .header {
+    display: flex;
+    background-color: rgba(13, 23, 7, 0.927);
+    align-items: center;
+}
+.navbar{
+    display: flex;
+    gap:45px;
+    flex: 1;
+   justify-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 20px;}
+    
+.logo img{
+    display: flex;
+width: 205px;
+margin: 10px;
+}
+.title{
+    display: flex;
+    background-color: rgba(145, 155, 145, 0.24);
+}
+
+.pagetitle{
+    margin-left: 120px;
+    font-size: larger;
+    color: rgba(13, 23, 7, 0.817);
+}
+
+
+
+.section1{
+    gap: 100px;
+    align-content: center;
+   text-align: center;
+   background-color: white;
+  
+}
+
+.section1 img{
+    width: 1445px;
+    border-radius: 15px; 
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 25px;
+  margin-bottom: 25px;
+  display: block
+   
+}
+
+.section1 h1{
+  font-size: 50px; 
+    color: white;
+    border: 3px solid rgb(255, 255, 255);
+    border-radius: 8px;
+    background-color:rgba(13, 23, 7, 0.927);
+}
+.section1 p{
+    text-align: left;
+    width:1000px;
+      margin-top: 0;
+    margin: 0 auto;
+    text-align: left;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    background-color:  white;
+
+}
+
+
+
+
+.section2{
+    display: flex;
+    justify-content: center;
+    gap: 0px;
+ }
+
+.section2 p{
+  margin: 0 auto;
+  text-align: left;
+}
+.section2 img{
+    width: 500px;
+    border-radius: 20px; 
+}
+.section h1{
+    font-size: 35px; 
+    color: white;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 8px;
+    background-color:rgba(13, 23, 7, 0.927);
+}
+.section{
+    text-align: center;
+    margin: 40px;
+    border: 2px solid;
+    border-radius: 15px;;
+    background-color: white;
+}
+.section p{
+    margin-bottom: 15px;
+    text-align: left;
+     width:300px;
+}
+
+
+
+.title3 {
+   text-align: center;
+    margin-top: 50px;
+    color: white;
+    border: 3px solid rgb(255, 255, 255);
+    background-color:rgba(13, 23, 7, 0.927);
+}
+.section3{
+display: flex;
+text-align: center;
+align-items:center ;
+}
+
+.section3 img{
+    width: 600px;
+    margin: 50px;
+    border-radius: 20px;
+}
+
+.section3 p{
+    margin: 50px;
+    font-size: 20px;
+}
+.section3 h1{
+  font-size: 50px; 
+    color: white;
+    border: 3px solid rgb(255, 255, 255);
+    border-radius: 8px;
+    background-color:rgba(13, 23, 7, 0.927);
+}

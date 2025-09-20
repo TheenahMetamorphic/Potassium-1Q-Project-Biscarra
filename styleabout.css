@@ -1,0 +1,42 @@
+
+a{
+    text-decoration: none;
+   color: rgb(255, 255, 255);
+
+}
+
+.navitem3{
+    text-decoration: underline;
+}
+body {
+  background-color: rgba(255, 255, 255, 0.718)
+}
+ .header {
+    display: flex;
+    background-color: rgba(13, 23, 7, 0.927);
+    align-items: center;
+}
+.navbar{
+    display: flex;
+    gap:45px;
+    flex: 1;
+   justify-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 20px;}
+    
+.logo img{
+    display: flex;
+width: 205px;
+margin: 10px;
+}
+
+.title{
+    display: flex;
+    background-color: rgba(145, 155, 145, 0.24);
+}
+
+.pagetitle{
+    margin-left: 120px;
+    font-size: larger;
+    color: rgba(13, 23, 7, 0.817);}
+
